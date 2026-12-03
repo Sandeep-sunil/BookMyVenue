@@ -1,13 +1,91 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Navbar</title>
+    <title>BookMyVenue | Find Your Perfect Venue</title>
+
     <link rel="stylesheet" href="nav.css">
+    <link re* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.navigationbar {
+    background: white;
+    font-family: Calibri, sans-serif;
+    padding: 15px;
+}
+
+.navdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-container img {
+    height: 40px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu a {
+    color: #333;
+    font-size: 16px;
+}
+
+.login-btn {
+    background: #01abf4;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.login-btn:hover {
+    background: #555;
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.chip {
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.chip:hover {
+    background: #f0f0f0;
+}
+
+.chip.active {
+    background: #333;
+    color: white;
+    border-color: #333;
+}   l="stylesheet" href="hero.css">
+    <link rel="stylesheet" href="cards.css">
+    <link rel="stylesheet" href="detail.css">
+    <link rel="stylesheet" href="footer.css">
 </head>
+
 <body>
-    <header class="navigationbar">
+
+    <!-- MEMBER 4: NAVIGATION -->
+    <header id="nav">
         <div class="navdiv">
             <div class="logo-container">
                 <img src="images/logo.jpeg" alt="Logo">
@@ -26,6 +104,75 @@
             <a href="#" class="chip">Auditorium</a>
             <a href="#" class="chip">Seminar</a>
         </div>
+        
     </header>
+
+
+    <!-- MEMBER 2: HERO -->
+    <section id="hero">
+       
+    </section>
+
+
+    <!-- MEMBER 3: VENUE CARDS -->
+    <section id="venues">
+        
+    </section>
+
+
+    <!-- MEMBER 5: VENUE DETAILS -->
+    <section id="details">
+       
+    </section>
+
+
+    <!-- MEMBER 1: HOW IT WORKS -->
+    <section id="how-it-works">
+        <div class="section-heading">
+            <h2>How It Works</h2>
+            <p>Book your perfect venue in three simple steps.</p>
+        </div>
+
+        <div class="steps-container">
+
+            <div class="step">
+                <div class="step-number">01</div>
+                <h3>Discover</h3>
+                <p>Explore different venues and find the perfect
+                   location for your special event.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">02</div>
+                <h3>Book</h3>
+                <p>Choose your preferred venue and submit
+                   your booking request easily.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">03</div>
+                <h3>Celebrate</h3>
+                <p>Confirm your booking and enjoy
+                   your memorable event.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- MEMBER 1: FOOTER -->
+    <footer id="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>BookMyVenue</h2>
+                <p>Find the perfect space for every occasion.</p>
+            </div>
+
+            
+
+    </footer>
+
 </body>
-</html>   
+</html>
