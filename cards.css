@@ -1,0 +1,110 @@
+
+/* Member 3 - Venue Cards */
+
+* {
+    box-sizing: border-box;
+}
+
+.venues-section {
+    padding: 40px 6%;
+}
+
+.venues-section h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.venue-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.venue-card {
+    flex: 1 1 260px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+    padding: 0;
+    margin: 0;
+}
+
+.venue-image {
+    height: 170px;
+    width: 100%;
+}
+
+.image-one {
+    background: #b9c9bd;
+}
+
+.image-two {
+    background: #b8c7d9;
+}
+
+.image-three {
+    background: #d9c5ad;
+}
+
+.venue-info {
+    padding: 18px;
+}
+
+.venue-info h3 {
+    margin: 0 0 8px;
+    font-size: 19px;
+}
+
+.location {
+    color: #777;
+    margin: 5px 0;
+}
+
+.price {
+    color: #16845b;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.facilities {
+    color: #666;
+    font-size: 13px;
+}
+
+.view-btn {
+    width: 100%;
+    padding: 10px;
+    background: #16845b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.view-btn:hover {
+    background: #116b49;
+}
+
+.view-btn:focus-visible {
+    outline: 3px solid #14243a;
+    outline-offset: 3px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    .venues-section {
+        padding: 25px 5%;
+    }
+
+    .venue-container {
+        flex-direction: column;
+    }
+
+    .venue-card {
+        width: 100%;
+    }
+
+}
