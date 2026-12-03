@@ -1,0 +1,153 @@
+
+/* MEMBER 5: VENUE DETAILS */
+
+#details {
+    padding: 60px 8%;
+    background-color: #f8f9fc;
+    font-family: Arial, sans-serif;
+}
+
+.detail-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.detail-gallery {
+    flex: 1;
+    min-width: 0;
+}
+
+.main-image {
+    height: 300px;
+    background-color: #dce3ed;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #526174;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.small-images {
+    display: flex;
+    gap: 12px;
+}
+
+.small-image {
+    flex: 1;
+    height: 100px;
+    background-color: #e5eaf1;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #526174;
+    font-size: 13px;
+}
+
+.detail-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.detail-info h2 {
+    font-size: 28px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.detail-location {
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.detail-price {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2563eb;
+    margin-bottom: 25px;
+}
+
+.detail-price span {
+    font-size: 15px;
+    font-weight: normal;
+    color: #64748b;
+}
+
+.detail-facilities h3 {
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+
+.detail-facilities ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+    color: #475569;
+    line-height: 1.9;
+}
+
+.detail-capacity {
+    color: #334155;
+    margin-bottom: 25px;
+}
+
+.book-button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 13px 30px;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.book-button:hover {
+    background-color: #1d4ed8;
+}
+
+.book-button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    #details {
+        padding: 30px 5%;
+    }
+
+    .detail-container {
+        flex-direction: column;
+        padding: 20px;
+        gap: 25px;
+    }
+
+    .detail-gallery,
+    .detail-info {
+        width: 100%;
+    }
+
+    .main-image {
+        height: 220px;
+    }
+
+    .small-image {
+        height: 75px;
+        font-size: 11px;
+    }
+
+    .detail-info h2 {
+        font-size: 23px;
+    }
+}
