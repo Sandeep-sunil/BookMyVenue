@@ -1,0 +1,159 @@
+
+/* GENERAL SETTINGS */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* HOW IT WORKS SECTION */
+#how-it-works {
+    padding: 60px 8%;
+    background-color: #f5f7fa;
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    color:#222;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.steps-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.step {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    flex: 1 1 220px;
+    max-width: 320px;
+    border: 1px solid #e5e5e5;
+}
+
+.step-number {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 20px;
+    background-color: #243b64;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.step h3 {
+    color: #243b64;
+    margin-bottom: 12px;
+}
+
+.step p {
+    color: #666;
+    line-height: 1.6;
+}
+
+
+/* FOOTER */
+#footer {
+    background-color: #17243a;
+    color: white;
+    padding: 45px 8% 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-brand h2 {
+    margin-top: 0;
+}
+
+.footer-brand p {
+    color: #cbd3df;
+}
+
+.footer-links h3 {
+    margin-top: 0;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #cbd3df;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.footer-links a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #46536a;
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    color: #cbd3df;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+
+    #how-it-works {
+        padding: 40px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .steps-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .step {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+}
