@@ -1,5 +1,7 @@
 
-/* Member 3 - Venue Cards */
+/* =================================
+   MEMBER 3 - VENUE CARDS
+================================= */
 
 * {
     box-sizing: border-box;
@@ -11,30 +13,41 @@
 
 .venues-section h2 {
     font-size: 28px;
-    margin-bottom: 25px;
+    margin-bottom: 15px;
 }
 
+/* Favourite counter */
+.favourite-count {
+    color: #16845b;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
 
-/* Member 3 - Day 2 CSS Grid */
+/* =================================
+   RESPONSIVE CSS GRID
+================================= */
 
 .venue-container {
     display: grid;
-    grid-template-columns:
-        repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 25px;
     align-items: stretch;
 }
 
-/* Card styling */
+/* =================================
+   VENUE CARD STYLING
+================================= */
+
 .venue-card {
     border: 1px solid #ddd;
     border-radius: 12px;
     overflow: hidden;
     background: white;
+    padding: 0;
+    margin: 0;
 
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
 }
 
 /* Hover effect */
@@ -43,57 +56,36 @@
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
-/* Favourite button */
-.favourite-btn {
-    border: none;
-    background: transparent;
-    font-size: 24px;
-    cursor: pointer;
-    color: #777;
-    transition: transform 0.2s ease, color 0.2s ease;
-}
-
-.favourite-btn:hover {
-    transform: scale(1.2);
-}
-
-.favourite-btn.active {
-    color: #e04460;
-}
-
-.favourite-btn:focus-visible {
-    outline: 2px solid #16845b;
-    outline-offset: 3px;
-    border-radius: 4px;
-}
-
-
-.venue-card {
-    flex: 1 1 260px;
-    border: 1px solid #ddd;
-    border-radius: 12px;
-    overflow: hidden;
-    background: white;
-    padding: 0;
-    margin: 0;
-}
+/* =================================
+   VENUE IMAGES
+================================= */
 
 .venue-image {
-    height: 170px;
     width: 100%;
+    height: 170px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
+/* Grand Palace Hall */
 .image-one {
-    background: #b9c9bd;
+    background-image: url("images/TownHallPalace.png");
 }
 
+/* City Auditorium */
 .image-two {
-    background: #b8c7d9;
+    background-image: url("images/CityAiditorium.jpeg");
 }
 
+/* Tech Conference Room */
 .image-three {
-    background: #d9c5ad;
+    background-image: url("images/TechConferenceRoom.png");
 }
+
+/* =================================
+   VENUE INFORMATION
+================================= */
 
 .venue-info {
     padding: 18px;
@@ -120,6 +112,50 @@
     font-size: 13px;
 }
 
+/* =================================
+   VENUE HEADING AND FAVOURITES
+================================= */
+
+.venue-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.venue-heading h3 {
+    margin: 0;
+}
+
+.favourite-btn {
+    border: none;
+    background: transparent;
+    font-size: 24px;
+    cursor: pointer;
+    color: #777;
+
+    transition: transform 0.2s ease,
+                color 0.2s ease;
+}
+
+.favourite-btn:hover {
+    transform: scale(1.2);
+}
+
+.favourite-btn.active {
+    color: #e04460;
+}
+
+.favourite-btn:focus-visible {
+    outline: 2px solid #16845b;
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+/* =================================
+   VIEW BUTTON
+================================= */
+
 .view-btn {
     width: 100%;
     padding: 10px;
@@ -139,78 +175,12 @@
     outline-offset: 3px;
 }
 
-/* Mobile responsiveness */
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
 
 @media (max-width: 600px) {
-
     .venues-section {
         padding: 25px 5%;
     }
-
-    .venue-container {
-        flex-direction: column;
-    }
-
-    .venue-card {
-        width: 100%;
-    }
-
-}
-
-.venue-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-}
-
-.venue-heading h3 {
-    margin: 0;
-}
-
-/* Venue heading */
-.venue-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-}
-
-.venue-heading h3 {
-    margin: 0;
-}
-
-/* Favourite counter */
-.favourite-count {
-    color: #16845b;
-    font-weight: 600;
-}
-
-/* Favourite button */
-.favourite-btn {
-    border: none;
-    background: transparent;
-    font-size: 24px;
-    cursor: pointer;
-    color: #777;
-    transition: transform 0.2s ease, color 0.2s ease;
-}
-
-.favourite-btn:hover {
-    transform: scale(1.2);
-}
-
-.favourite-btn.active {
-    color: #e04460;
-}
-
-.favourite-btn:focus-visible {
-    outline: 2px solid #16845b;
-    outline-offset: 3px;
-}
-
-.venue-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 25px;
 }
