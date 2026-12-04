@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="css/detail.css">
     <link rel="stylesheet" href="css/footer.css">
 
+    <script defer src="js/hero.js"></script>
     <script defer src="js/nav.js"></script>
     <script defer src="js/detail.js"></script>
     <script src="js/cards.js" defer></script>
@@ -54,49 +55,79 @@
 
 
     <!-- MEMBER 2: HERO -->
-    
     <section id="hero">
+
         <div class="hero-content">
-            <h1>find yours dream venue</h1>
-            <p>Discover and book the perfect space for your special occasions.</p>
+
+            <h1>Find Your Perfect Venue</h1>
+
+            <p>
+                Discover and book the perfect space
+                for your special occasions.</p>
+
+            <form method="get" class="search-form" id="venue-form" novalidate>
+
+                <!-- CITY -->
+                <div class="form-group">
+                    <label for="city">City</label>
+                    <input
+                        type="text"
+                        id="city"
+                        name="city"
+                        placeholder="Enter city"
+                        required
+                    >
+                    <small id="city-error" class="error-message"></small></div>
+
+                <!-- CATEGORY -->
+                <div class="form-group">
+                    <label for="category">Venue Category</label>
+
+                    <select id="category" name="category" required>
+                        <option value="">Select Category</option>
+                        <option value="wedding-hall">Wedding Hall</option>
+                        <option value="auditorium">Auditorium</option>
+                        <option value="party-hall">Party Hall</option>
+                        <option value="seminar-hall">Seminar Hall</option></select>
+
+                    <small id="category-error" class="error-message"></small>
+                </div>
+
+                <!-- DATE -->
+                <div class="form-group">
+                    <label for="date">Event Date</label>
+                    <input
+                        type="date"
+                        id="date"
+                        name="date"
+                        required
+                    >
+                    <small id="date-error" class="error-message"></small>
+                </div>
+
+                <!-- GUESTS -->
+                <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+                    <input
+                        type="number"
+                        id="guests"
+                        name="guests"
+                        placeholder="Enter guests"
+                        min="1"
+                        max="10000"
+                        required
+                    >
+                    <small id="guests-error" class="error-message"></small>
+                </div>
+
+                <button type="submit">Search Venues</button>
+
+            </form>
+
+            <!-- SEARCH RESULT -->
+            <p id="search-result" aria-live="polite"></p>
+
         </div>
-
-        <form method="get" class="search-form">
-
-            <div class="form-group">
-                <label for="city">City</label>
-                <input type="text" id="city" name="city"
-                       placeholder="Enter city" required>
-            </div>
-
-            <div class="form-group">
-                <label for="category">Venue Category</label>
-                <select id="category" name="category" required>
-                    <option value="">Select Category</option>
-                    <option value="wedding-hall">Wedding Hall</option>
-                    <option value="auditorium">Auditorium</option>
-                    <option value="party-hall">Party Hall</option>
-                    <option value="seminar-hall">Seminar Hall</option>
-                </select>
-            </div>
-
-            <div class="form-group">
-                <label for="date">Event Date</label>
-                <input type="date" id="date" name="date" required>
-            </div>
-
-            <div class="form-group">
-                <label for="guests">Number of Guests</label>
-                <input type="number" id="guests" name="guests"
-                       min="1" placeholder="Enter guests" required>
-            </div>
-
-            <button type="submit">Search Venues</button>
-
-        </form>
-
-    </div>
-
 
     </section>
 
