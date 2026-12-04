@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="cards.css">
     <link rel="stylesheet" href="detail.css">
     <link rel="stylesheet" href="footer.css">
+    <script defer src="nav.js"></script>
 
     <script defer src="detail.js"></script>
     <script src="cards.js" defer></script>
@@ -19,11 +20,20 @@
 <body>
 
     <!-- MEMBER 4: NAVIGATION -->
-    <header id="nav">
+    <header id="nav" class="navigationbar">
         <div class="navdiv">
             <div class="logo-container">
                 <img src="images/logo.jpeg" alt="Logo">
             </div>
+            <button id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+                <img src="images/menu.svg" alt="">
+            </button>
+            <ul class="sidebar">
+                <li><a href="#">Explore</a></li>
+                <li><a href="#">List your venue</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#" class="login-btn">Login</a></li>
+            </ul>
             <ul class="menu">
                 <li><a href="#">Explore</a></li>
                 <li><a href="#">List your venue</a></li>
@@ -38,6 +48,7 @@
             <a href="#" class="chip">Auditorium</a>
             <a href="#" class="chip">Seminar</a>
         </div>
+        <p id="filter-status">Showing: All venues</p>
     </header>
 
 
