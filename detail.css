@@ -1,0 +1,175 @@
+/* Member 5 - Venue Details */
+
+#details {
+    padding: 50px 6%;
+    background: #f5f7fa;
+}
+
+.detail-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: start;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.detail-gallery,
+.detail-info {
+    min-width: 0;
+}
+
+.main-image {
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    color: #243b64;
+    font-size: 22px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.small-images {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.small-image {
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    color: #243b64;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.small-image:hover {
+    transform: translateY(-3px);
+}
+
+.small-image.active {
+    border-color: #16845b;
+}
+
+.small-image:focus-visible {
+    outline: 3px solid #243b64;
+    outline-offset: 3px;
+}
+
+.detail-info {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e5e5e5;
+}
+
+.detail-info h2 {
+    color: #243b64;
+    margin-top: 0;
+}
+
+.detail-location {
+    color: #777;
+}
+
+.detail-price {
+    color: #16845b;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.detail-price span {
+    font-size: 15px;
+    color: #777;
+    font-weight: normal;
+}
+
+.detail-facilities h3 {
+    color: #243b64;
+}
+
+.detail-facilities ul {
+    padding-left: 20px;
+    line-height: 2;
+    color: #555;
+}
+
+.detail-capacity {
+    margin: 20px 0;
+}
+
+.book-button {
+    width: 100%;
+    padding: 12px;
+    background: #16845b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.book-button:hover {
+    background: #116b49;
+}
+
+.price-calculator {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.price-calculator h3 {
+    color: #243b64;
+}
+
+.price-calculator label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.price-calculator input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.calculator-total {
+    color: #16845b;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+    #details {
+        padding: 30px 5%;
+    }
+
+    .detail-container {
+        grid-template-columns: 1fr;
+    }
+
+    .main-image {
+        height: 230px;
+    }
+
+    .small-image {
+        height: 65px;
+        font-size: 10px;
+    }
+
+    .detail-info {
+        padding: 18px;
+    }
+}
