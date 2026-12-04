@@ -2,21 +2,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BookMyVenue | Find Your Perfect Venue</title>
-
+    
     <link rel="stylesheet" href="nav.css">
     <link rel="stylesheet" href="hero.css">
     <link rel="stylesheet" href="cards.css">
     <link rel="stylesheet" href="detail.css">
     <link rel="stylesheet" href="footer.css">
+<<<<<<< HEAD
     <script src="hero.js" defer></script>
+=======
+    <script defer src="nav.js"></script>
+
+    <script defer src="detail.js"></script>
+    <script src="cards.js" defer></script>
+>>>>>>> 952f8a24047345314ae341fe79f6ab0b122771a2
 </head>
 
 <body>
 
     <!-- MEMBER 4: NAVIGATION -->
-    <header id="nav">
-        
+    <header id="nav" class="navigationbar">
+        <div class="navdiv">
+            <div class="logo-container">
+                <img src="images/logo.jpeg" alt="Logo">
+            </div>
+            <button id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+                <img src="images/menu.svg" alt="">
+            </button>
+            <ul class="sidebar">
+                <li><a href="#">Explore</a></li>
+                <li><a href="#">List your venue</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#" class="login-btn">Login</a></li>
+            </ul>
+            <ul class="menu">
+                <li><a href="#">Explore</a></li>
+                <li><a href="#">List your venue</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#" class="login-btn">Login</a></li>
+            </ul>
+        </div>
+
+        <div class="chips">
+            <a href="#" class="chip active">All</a>
+            <a href="#" class="chip">Wedding</a>
+            <a href="#" class="chip">Auditorium</a>
+            <a href="#" class="chip">Seminar</a>
+        </div>
+        <p id="filter-status">Showing: All venues</p>
     </header>
 
 
@@ -98,18 +134,133 @@
     </section>
 
 
-    <!-- MEMBER 3: VENUE CARDS -->
-    <section id="venues">
-        
+    
+
+<!-- MEMBER 3: VENUE CARDS -->
+<section id="venues">
+    <section class="venues-section">
+
+        <h2>Explore Venues</h2>
+
+        <!-- Favourite counter -->
+        <p class="favourite-count">
+            Favourites:
+            <span id="favourite-count" aria-live="polite">0</span>
+        </p>
+
+        <div class="venue-container">
+
+            <!-- VENUE 1 -->
+            <div class="venue-card">
+                <div class="venue-image image-one"></div>
+
+                <div class="venue-info">
+                    <div class="venue-heading">
+                        <h3>Grand Palace Hall</h3>
+                        <button class="favourite-btn"
+                            type="button"
+                            aria-label="Add Grand Palace Hall to favourites"
+                            aria-pressed="false">♡</button>
+                    </div>
+
+                    <p class="location">Kottayam</p>
+                    <p class="price">₹2,500 / hour</p>
+                    <p class="facilities">AC · Parking · Stage</p>
+
+                    <button class="view-btn" type="button">View</button>
+                </div>
+            </div>
+
+            <!-- VENUE 2 -->
+            <div class="venue-card">
+                <div class="venue-image image-two"></div>
+
+                <div class="venue-info">
+                    <div class="venue-heading">
+                        <h3>City Auditorium</h3>
+                        <button class="favourite-btn"
+                            type="button"
+                            aria-label="Add City Auditorium to favourites"
+                            aria-pressed="false">♡</button>
+                    </div>
+
+                    <p class="location">Ernakulam</p>
+                    <p class="price">₹3,000 / hour</p>
+                    <p class="facilities">AC · Projector · Stage</p>
+
+                    <button class="view-btn" type="button">View</button>
+                </div>
+            </div>
+
+            <!-- VENUE 3 -->
+            <div class="venue-card">
+                <div class="venue-image image-three"></div>
+
+                <div class="venue-info">
+                    <div class="venue-heading">
+                        <h3>Tech Conference Room</h3>
+                        <button class="favourite-btn"
+                            type="button"
+                            aria-label="Add Tech Conference Room to favourites"
+                            aria-pressed="false">♡</button>
+                    </div>
+
+                    <p class="location">Kochi</p>
+                    <p class="price">₹1,500 / hour</p>
+                    <p class="facilities">Wi-Fi · AC · Projector</p>
+
+                    <button class="view-btn" type="button">View</button>
+                </div>
+            </div>
+
+        </div>
     </section>
+</section>
 
-
+    
     <!-- MEMBER 5: VENUE DETAILS -->
     <section id="details">
-       
+        <div class="detail-container">
+
+            <div class="detail-gallery">
+                <div class="main-image">Main Venue Image</div>
+
+                <div class="small-images">
+                    <div class="small-image">Image 2</div>
+                    <div class="small-image">Image 3</div>
+                    <div class="small-image">Image 4</div>
+                </div>
+            </div>
+
+            <div class="detail-info">
+                <h2>Grand Palace Convention Centre</h2>
+                <p class="detail-location">Kochi, Kerala</p>
+
+                <p class="detail-price">₹2,500 <span>/ hour</span></p>
+
+                <div class="detail-facilities">
+                    <h3>Facilities</h3>
+                    <ul>
+                        <li>Air Conditioning</li>
+                        <li>Parking</li>
+                        <li>Wi-Fi</li>
+                        <li>Stage and Lighting</li>
+                        <li>Catering Service</li>
+                    </ul>
+                </div>
+
+                <p class="detail-capacity">
+                    <strong>Capacity:</strong> 500 Guests
+                </p>
+
+                <button class="book-button">Book Now</button>
+            </div>
+
+        </div>
     </section>
 
 
+<script defer src="footer.js"></script>
     <!-- MEMBER 1: HOW IT WORKS -->
     <section id="how-it-works">
         <div class="section-heading">
@@ -154,7 +305,22 @@
                 <p>Find the perfect space for every occasion.</p>
             </div>
 
-            
+         <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li>
+                    <a href="#hero">Home</a>
+                    <a href="#venues">Explore venue</a>
+                    <a href="#how-it-works">How it Works</a>
+                </li>
+            </ul>
+         </div>
+         <div class="footer-bottom">
+            <p>BookMyVenue. All rights reserved</p>
+         </div>   
+        <button id="back-to-top" type="button">
+            Back to Top
+        </button>
 
     </footer>
 

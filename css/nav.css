@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.navigationbar {
+    background: white;
+    font-family: Calibri, sans-serif;
+    padding: 15px;
+}
+
+.navdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-container img {
+    height: 40px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu a {
+    color: #333;
+    font-size: 16px;
+}
+
+.login-btn {
+    background: #01abf4;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.login-btn:hover {
+    background: #555;
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.chip {
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.chip:hover {
+    background: #f0f0f0;
+}
+
+.chip.active {
+    background: #333;
+    color: white;
+    border-color: #333;
+}   
+.sidebar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    z-index: 999;
+    background-color: rgba(255, 255, 255, 0.706);
+    backdrop-filter: blur(10px);
+    box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+.sidebar li{
+    width: 100%;
+
+}
+.sidebar a{
+    width: 100%;
+}
+#menu-toggle{
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+#menu-toggle img{
+    width: 28px;
+    height: 28px;
+}
+.sidebar li{
+    padding: 15px;
+}
+.sidebar.open{
+    display:flex;
+}
+@media (max-width: 768px) {
+    .menu {
+        display: none;
+    }
+
+    #menu-toggle {
+        display: block;
+    }
+}
+#filter-status{
+    margin-top: 10px;
+    font-family: Calibri,sans-serif;
+    font-size: 14px;
+    color:#555
+}
+#filter-status {
+    margin-top: 10px;
+    font-family: Calibri, sans-serif;
+    font-size: 14px;
+    color: #555;
+}
+
+@media (max-width: 768px) {
+    .chips {
+        gap: 6px;
+    }
+
+    .chip {
+        font-size: 13px;
+        padding: 6px 10px;
+    }
+}
+@media (max-width: 768px) {
+    .menu {
+        display: none;
+    }
+
+    #menu-toggle {
+        display: block;
+    }
+
+    .sidebar.open {
+        display: flex;
+    }
+}
