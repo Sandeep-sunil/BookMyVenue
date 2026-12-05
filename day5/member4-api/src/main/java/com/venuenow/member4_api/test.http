@@ -1,0 +1,10 @@
+POST http://localhost:8080/facilities
+Content-Type: application/json
+
+{
+  "name": "Air Conditioning",
+  "category": "Comfort"
+}
+
+###
+GET http://localhost:8080/facilities
