@@ -6,16 +6,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BookMyVenue | Find Your Perfect Venue</title>
     
-    <link rel="stylesheet" href="nav.css">
-    <link rel="stylesheet" href="hero.css">
-    <link rel="stylesheet" href="cards.css">
-    <link rel="stylesheet" href="detail.css">
-    <link rel="stylesheet" href="footer.css">
-    <script defer src="nav.js"></script>
+    <link rel="stylesheet" href="css/nav.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/detail.css">
+    <link rel="stylesheet" href="css/footer.css">
 
-    <script defer src="detail.js"></script>
-    <script src="cards.js" defer></script>
+    <script defer src="js/hero.js"></script>
+    <script defer src="js/nav.js"></script>
+    <script defer src="js/detail.js"></script>
+    <script src="js/cards.js" defer></script>
 </head>
+
 
 <body>
 
@@ -53,54 +55,82 @@
 
 
     <!-- MEMBER 2: HERO -->
-    
     <section id="hero">
+
         <div class="hero-content">
-            <h1>find yours dream venue</h1>
-            <p>Discover and book the perfect space for your special occasions.</p>
+
+            <h1>Find Your Perfect Venue</h1>
+
+            <p>
+                Discover and book the perfect space
+                for your special occasions.</p>
+
+            <form method="get" class="search-form" id="venue-form" novalidate>
+
+                <!-- CITY -->
+                <div class="form-group">
+                    <label for="city">City</label>
+                    <input
+                        type="text"
+                        id="city"
+                        name="city"
+                        placeholder="Enter city"
+                        required
+                    >
+                    <small id="city-error" class="error-message"></small></div>
+
+                <!-- CATEGORY -->
+                <div class="form-group">
+                    <label for="category">Venue Category</label>
+
+                    <select id="category" name="category" required>
+                        <option value="">Select Category</option>
+                        <option value="wedding-hall">Wedding Hall</option>
+                        <option value="auditorium">Auditorium</option>
+                        <option value="party-hall">Party Hall</option>
+                        <option value="seminar-hall">Seminar Hall</option></select>
+
+                    <small id="category-error" class="error-message"></small>
+                </div>
+
+                <!-- DATE -->
+                <div class="form-group">
+                    <label for="date">Event Date</label>
+                    <input
+                        type="date"
+                        id="date"
+                        name="date"
+                        required
+                    >
+                    <small id="date-error" class="error-message"></small>
+                </div>
+
+                <!-- GUESTS -->
+                <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+                    <input
+                        type="number"
+                        id="guests"
+                        name="guests"
+                        placeholder="Enter guests"
+                        min="1"
+                        max="10000"
+                        required
+                    >
+                    <small id="guests-error" class="error-message"></small>
+                </div>
+
+                <button type="submit">Search Venues</button>
+
+            </form>
+
+            <!-- SEARCH RESULT -->
+            <p id="search-result" aria-live="polite"></p>
+
         </div>
-
-        <form method="get" class="search-form">
-
-            <div class="form-group">
-                <label for="city">City</label>
-                <input type="text" id="city" name="city"
-                       placeholder="Enter city" required>
-            </div>
-
-            <div class="form-group">
-                <label for="category">Venue Category</label>
-                <select id="category" name="category" required>
-                    <option value="">Select Category</option>
-                    <option value="wedding-hall">Wedding Hall</option>
-                    <option value="auditorium">Auditorium</option>
-                    <option value="party-hall">Party Hall</option>
-                    <option value="seminar-hall">Seminar Hall</option>
-                </select>
-            </div>
-
-            <div class="form-group">
-                <label for="date">Event Date</label>
-                <input type="date" id="date" name="date" required>
-            </div>
-
-            <div class="form-group">
-                <label for="guests">Number of Guests</label>
-                <input type="number" id="guests" name="guests"
-                       min="1" placeholder="Enter guests" required>
-            </div>
-
-            <button type="submit">Search Venues</button>
-
-        </form>
-
-    </div>
-
 
     </section>
 
-
-    
 
 <!-- MEMBER 3: VENUE CARDS -->
 <section id="venues">
@@ -108,7 +138,7 @@
 
         <h2>Explore Venues</h2>
 
-        <!-- Favourite counter -->
+        <!-- Favourite Counter -->
         <p class="favourite-count">
             Favourites:
             <span id="favourite-count" aria-live="polite">0</span>
@@ -116,72 +146,124 @@
 
         <div class="venue-container">
 
-            <!-- VENUE 1 -->
+            <!-- VENUE 1: GRAND PALACE HALL -->
             <div class="venue-card">
-                <div class="venue-image image-one"></div>
+
+                <img
+                    class="venue-image"
+                    src="images/TownHallPalace.jpeg"
+                    alt="Grand Palace Hall">
 
                 <div class="venue-info">
+
                     <div class="venue-heading">
                         <h3>Grand Palace Hall</h3>
-                        <button class="favourite-btn"
+
+                        <button
+                            class="favourite-btn"
                             type="button"
                             aria-label="Add Grand Palace Hall to favourites"
-                            aria-pressed="false">♡</button>
+                            aria-pressed="false">
+                            ♡
+                        </button>
                     </div>
 
                     <p class="location">Kottayam</p>
-                    <p class="price">₹2,500 / hour</p>
-                    <p class="facilities">AC · Parking · Stage</p>
 
-                    <button class="view-btn" type="button">View</button>
+                    <p class="price">₹2,500 / hour</p>
+
+                    <p class="facilities">
+                        AC · Parking · Stage
+                    </p>
+
+                    <button class="view-btn" type="button">
+                        View
+                    </button>
+
                 </div>
             </div>
 
-            <!-- VENUE 2 -->
+
+            <!-- VENUE 2: CITY AUDITORIUM -->
             <div class="venue-card">
-                <div class="venue-image image-two"></div>
+
+                <img
+                    class="venue-image"
+                    src="images/CityAuditorium.jpeg"
+                    alt="City Auditorium">
 
                 <div class="venue-info">
+
                     <div class="venue-heading">
                         <h3>City Auditorium</h3>
-                        <button class="favourite-btn"
+
+                        <button
+                            class="favourite-btn"
                             type="button"
                             aria-label="Add City Auditorium to favourites"
-                            aria-pressed="false">♡</button>
+                            aria-pressed="false">
+                            ♡
+                        </button>
                     </div>
 
                     <p class="location">Ernakulam</p>
-                    <p class="price">₹3,000 / hour</p>
-                    <p class="facilities">AC · Projector · Stage</p>
 
-                    <button class="view-btn" type="button">View</button>
+                    <p class="price">₹3,000 / hour</p>
+
+                    <p class="facilities">
+                        AC · Projector · Stage
+                    </p>
+
+                    <button class="view-btn" type="button">
+                        View
+                    </button>
+
                 </div>
             </div>
 
-            <!-- VENUE 3 -->
+
+            <!-- VENUE 3: TECH CONFERENCE ROOM -->
             <div class="venue-card">
-                <div class="venue-image image-three"></div>
+
+                <img
+                    class="venue-image"
+                    src="images/TechConferenceRoom.png"
+                    alt="Tech Conference Room">
 
                 <div class="venue-info">
+
                     <div class="venue-heading">
                         <h3>Tech Conference Room</h3>
-                        <button class="favourite-btn"
+
+                        <button
+                            class="favourite-btn"
                             type="button"
                             aria-label="Add Tech Conference Room to favourites"
-                            aria-pressed="false">♡</button>
+                            aria-pressed="false">
+                            ♡
+                        </button>
                     </div>
 
                     <p class="location">Kochi</p>
-                    <p class="price">₹1,500 / hour</p>
-                    <p class="facilities">Wi-Fi · AC · Projector</p>
 
-                    <button class="view-btn" type="button">View</button>
+                    <p class="price">₹1,500 / hour</p>
+
+                    <p class="facilities">
+                        Wi-Fi · AC · Projector
+                    </p>
+
+                    <button class="view-btn" type="button">
+                        View
+                    </button>
+
                 </div>
             </div>
 
         </div>
     </section>
 </section>
+
+
 
     
     <!-- MEMBER 5: VENUE DETAILS -->
@@ -226,7 +308,7 @@
     </section>
 
 
-<script defer src="footer.js"></script>
+<script defer src="js/footer.js"></script>
     <!-- MEMBER 1: HOW IT WORKS -->
     <section id="how-it-works">
         <div class="section-heading">
