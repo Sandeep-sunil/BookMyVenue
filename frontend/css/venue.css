@@ -1,0 +1,54 @@
+
+.detail-section {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.back-link {
+    display: inline-block;
+    color: #16845b;
+    text-decoration: none;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.detail-card {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.detail-info h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.detail-info p {
+    font-size: 16px;
+    margin: 18px 0;
+    line-height: 1.6;
+}
+
+#detail-status {
+    color: #16845b;
+    font-weight: 600;
+    margin: 20px 0;
+}
+
+@media (max-width: 600px) {
+    .detail-section {
+        padding: 15px;
+        margin: 15px auto;
+    }
+
+    .detail-card {
+        padding: 20px;
+    }
+
+    .detail-info h2 {
+        font-size: 23px;
+    }
+}

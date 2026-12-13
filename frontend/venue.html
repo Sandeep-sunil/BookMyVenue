@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Venue Details | BookMyVenue</title>
+
+    <link rel="stylesheet" href="cards.css">
+    <link rel="stylesheet" href="venue.css">
+
+    <script src="js/config.js" defer></script>
+    <script src="venue.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>BookMyVenue</h1>
+        <p>Venue Details</p>
+    </header>
+
+    <main class="detail-section">
+
+        <a href="explore.html" class="back-link">
+            ← Back to Explore
+        </a>
+
+        <p id="detail-status">Loading venue details...</p>
+
+        <section id="venue-details" hidden>
+
+            <div class="detail-card">
+
+                <div class="detail-info">
+
+                    <h2 id="venue-name"></h2>
+
+                    <p>
+                        <strong>City:</strong>
+                        <span id="venue-city"></span>
+                    </p>
+
+                    <p>
+                        <strong>Capacity:</strong>
+                        <span id="venue-capacity"></span> people
+                    </p>
+
+                    <p>
+                        <strong>Price:</strong>
+                        ₹<span id="venue-price"></span> / hour
+                    </p>
+
+                    <p>
+                        <strong>Facilities:</strong>
+                        <span id="venue-facilities"></span>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

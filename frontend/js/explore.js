@@ -61,6 +61,10 @@ function displayVenues(venues) {
         button.textContent = "View Venue";
 
         button.addEventListener("click", () => {
+            window.location.href = `venue.html?id=${venue.id}`;
+        });
+
+        button.addEventListener("click", () => {
             statusMessage.textContent =
                 `Selected: ${venue.name} (ID: ${venue.id})`;
         });
