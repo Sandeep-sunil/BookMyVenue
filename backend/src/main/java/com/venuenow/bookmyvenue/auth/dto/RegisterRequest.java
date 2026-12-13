@@ -1,4 +1,4 @@
-package com.bookmyvenue.auth.dto;
+package com.venuenow.bookmyvenue.auth.dto;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

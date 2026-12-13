@@ -1,16 +1,17 @@
 
-package com.bookmyvenue.auth;
+package com.venuenow.bookmyvenue.auth;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.RestController;
+
+import com.venuenow.bookmyvenue.auth.dto.RegisterRequest;
+import com.venuenow.bookmyvenue.auth.dto.RegisterResponse;
+
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.http.ResponseEntity;
 import jakarta.validation.Valid;
-
-import com.bookmyvenue.auth.dto.RegisterRequest;
-import com.bookmyvenue.auth.dto.RegisterResponse;
 
 @RestController
 @RequestMapping("/auth")

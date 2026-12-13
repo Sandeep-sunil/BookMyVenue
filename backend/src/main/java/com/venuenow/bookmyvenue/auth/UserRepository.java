@@ -1,4 +1,4 @@
-package com.bookmyvenue.auth;
+package com.venuenow.bookmyvenue.auth;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.Optional;

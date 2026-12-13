@@ -1,4 +1,4 @@
-package com.bookmyvenue.auth;
+package com.venuenow.bookmyvenue.auth;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

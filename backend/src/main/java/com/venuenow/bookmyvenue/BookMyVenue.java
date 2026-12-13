@@ -1,4 +1,4 @@
-package com.bookmyvenue;
+package com.venuenow.bookmyvenue;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

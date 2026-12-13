@@ -1,13 +1,14 @@
 
-package com.bookmyvenue.auth;
+package com.venuenow.bookmyvenue.auth;
 
 import java.time.Instant;
 
 import org.springframework.stereotype.Service;
-import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 
-import com.bookmyvenue.auth.dto.RegisterRequest;
-import com.bookmyvenue.auth.dto.RegisterResponse;
+import com.venuenow.bookmyvenue.auth.dto.RegisterRequest;
+import com.venuenow.bookmyvenue.auth.dto.RegisterResponse;
+
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 
 @Service
 public class AuthService {

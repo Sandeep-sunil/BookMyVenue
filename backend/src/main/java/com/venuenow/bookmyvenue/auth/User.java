@@ -1,5 +1,5 @@
 
-package com.bookmyvenue.auth;
+package com.venuenow.bookmyvenue.auth;
 
 import jakarta.persistence.*;
 import java.time.Instant;

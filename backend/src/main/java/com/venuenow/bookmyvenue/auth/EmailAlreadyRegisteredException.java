@@ -1,4 +1,4 @@
-package com.bookmyvenue.auth;
+package com.venuenow.bookmyvenue.auth;
 
 public class EmailAlreadyRegisteredException extends RuntimeException {
 

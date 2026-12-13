@@ -1,4 +1,4 @@
-package com.bookmyvenue.config;
+package com.venuenow.bookmyvenue.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

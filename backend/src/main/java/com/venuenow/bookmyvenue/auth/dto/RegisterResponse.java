@@ -1,7 +1,8 @@
-package com.bookmyvenue.auth.dto;
+package com.venuenow.bookmyvenue.auth.dto;
 
-import com.bookmyvenue.auth.Role;
 import java.time.Instant;
+
+import com.venuenow.bookmyvenue.auth.Role;
 
 public  class RegisterResponse{
     private Long id;
