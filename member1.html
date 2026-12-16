@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width",initial-scale=1.0>
+        <title> 
+            BookMyVenue Users
+        </title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 30px;
+                background-color: green;
+            }
+            h1 {
+                text-align: center;
+                color: white;
+            }
+            #users-container {
+                display: grid;
+                grid-template-columns: repeat(3,1fr);
+                gap: 20px;
+            }
+            .user-card {
+                background-color: white;
+                padding: 20px;
+                border-radius: 10px;
+                border: 1px solid #ddd;
+            }
+            .user-card h2 {
+                color: green;
+            }
+            .user-card p {
+                color: green;
+            }
+            #message {
+                text-align: center;
+                margin: 20px;
+            }
+            @media (max-width: 750px) {
+                #users-container {
+                    grid-template-columns: repeat(2,1fr);
+                }
+            }
+            @media (max-width : 500px ) {
+                #users-container {
+                    grid-template-columns: 1fr;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <h1> BookMyVenue - Users</h1>
+        <p id="message"> Loading..</p>
+        <div id="users-container"></div>
+    </body>
+</html>
